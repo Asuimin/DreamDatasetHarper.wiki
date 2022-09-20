@@ -18,6 +18,9 @@ Welcome to the dream dataset wiki!
 ## ポケモンの中でもアルセウスがよく出現するのはなぜか？
 - ゲーム「レジェンズアルセウス」が原因説
 
+[![pokemon](https://raw.githubusercontent.com/Asuimin/image-archive/80d523c8c2f1ce424d8343fdd5af4a1fd3cf27cc/data/other/pokemon-box-link.svg)](https://github.com/AsPJT/dream-dataset-harper/blob/main/data/pokemon.tsv)
+
+
 ## 夢に出現したポケモンの初登場の地方の大半がホウエン地方まで（カントー地方、ジョウト地方、ホウエン地方）なのはなぜか？
 
 ## 夢に出現したポケモンの初登場の地方のほとんど（90％以上）がシンオウ地方まで（カントー地方、ジョウト地方、ホウエン地方、シンオウ地方）なのはなぜか？
