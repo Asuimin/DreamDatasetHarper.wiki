@@ -20,6 +20,11 @@ Welcome to the dream dataset wiki!
 
 [![pokemon](https://raw.githubusercontent.com/Asuimin/image-archive/80d523c8c2f1ce424d8343fdd5af4a1fd3cf27cc/data/other/pokemon-box-link.svg)](https://github.com/AsPJT/dream-dataset-harper/blob/main/data/pokemon.tsv)
 
+## 幼少期に好きだったニドキングや、現在も好きなメタモンが2022年9月21日現在、未だに登場せずにその他のポケモンは50匹以上登場しているのはなぜか？
+2022/09/21 作成
+
+# 今までにミズゴロウが2匹以上登場し、進化系のヌマクローとラグラージも1匹以上登場しているのはなぜか？(なぜこの3匹のポケモンが夢に現れたのか？)
+2022/09/21 作成
 
 ## 夢に出現したポケモンの初登場の地方の大半がホウエン地方まで（カントー地方、ジョウト地方、ホウエン地方）なのはなぜか？
 
